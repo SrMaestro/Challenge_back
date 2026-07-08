@@ -19,3 +19,4 @@ O fluxo de desenvolvimento, diagramas e a arquitetura do projeto estão document
 * [Tipos de Fraudes: Phishing e outros golpes](https://www.antispam.br/tipos/fraudes/#2) – AntiSpam.br
 * [Exemplos de e-mail de phishing: Como reconhecer](https://www.mcafee.com/blogs/pt-br/seguranca-na-internet/exemplos-de-e-mail-de-phishing-como-reconhecer-e-mails-de-phishing/) – McAfee
 * [O que é phishing?](https://www.ibm.com/br-pt/think/topics/phishing) – IBM
+* [Sistemas antifraude](https://blog.asaas.com/sistema-antifraude/) - Assas blog
